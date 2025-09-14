@@ -1,0 +1,104 @@
+<h1>
+    welcome to fortune finances
+ </h1>
+<link rel="icon" href=""> 
+ <p1>
+     kindly click the button below to follow our Youtube channel
+     </p1>
+     <br>
+     <button class="subscribe-button">SUBSCRIBE
+     </button> 
+     
+     <style>
+         .Subscribe-button{
+         background-color:rgb(200,0,0) ;
+         color: white ;
+         border: none ;
+         height: 30px ;
+         border-radius: 2px ;
+         }
+         </style>
+         <br></br>
+         <p2>join our channel to be our member</p2>
+         <h2><b>Welcome please enter your details to be a registered members</b></h2>
+                 <form>
+                             <input type="phone number" placeholder="Phone number..." required>
+          <button type="submit" class="Join">Join</button>
+        </form>
+          <style>
+         .Join-button{
+         background-color:rgb(200,0,0) ;
+         color: white ;
+         border: none ;
+         height: 30px ;
+         border-radius: 2px ;
+         }
+         </style>
+        <aside id="sidebar">
+          <div class="dark">
+            <h3><du>Get A Quote</du></h3>
+            <form class="quote">
+  						<div>
+  							<label>Name</label><br>
+  							<input type="text" placeholder="Name">
+  						</div>
+  						<div>
+  							<label>Email</label><br>
+  							<input type="email" placeholder="Email Address">
+  						</div>
+  						<div>
+  							<label>Message</label><br>
+  							<textarea placeholder="Message"></textarea>
+  						</div>
+  						<button class="button_1" type="submit">Send</button>
+					</form>
+          </div>
+        </aside>
+      </div>
+    </section>
+      <section id="newsletter">
+      <div class="container">
+        <h1>Subscribe To Our Newsletter</h1>
+        <form>
+          <input type="email" placeholder="Enter Email..." required>
+          <button type="submit" class="button_1">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="main">
+      <div class="container">
+        <article id="main-col">
+          <h1 class="page-title">Services</h1>
+          <ul id="services">
+            <li>
+              <h3>Website Design</h3>
+              <p>This website was created by Fortune Gurupira inorder to improve his bussiness of Finance and money londering.</p>
+						  <p>Pricing: $100 - $300</p>
+            </li>
+            <li>
+              <h3>About requirements</h3>
+              <p>A client is expected to have an ID number , address ,witnesses and a pay slip .</p>
+            </li>
+            <li>
+              <h3>About Payments</h3>
+              <p>Every client must pay on time , the failure to do so will result in fatal consiquences which involves collection of propeties.</p>
+						  <p>Pricing: 20% per 2weeks</p>
+            </li>
+          </ul>
+        </article>
+         <body>
+    <header>
+      <div class="container">
+        <div id="branding">
+          <h1><span class="highlight">@Gost Flame</span> Website</h1>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="current"><a href="fortunegurupira12@gmail.com">Contact us</a></li>
+            <li><a href="fortunegurupira12@gmail.com">Services</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
