@@ -73,7 +73,7 @@
           <ul id="services">
             <li>
               <h3>Website Design</h3>
-              <p>This website was created by Fortune Gurupira inorder to improve his bussiness of Finance and money londering.</p>
+              <p>This website was created by Fortune Gurupira inorder to improve his bussiness of Finance which offers loans.</p>
 						  <p>Pricing: $100 - $300</p>
             </li>
             <li>
@@ -96,8 +96,8 @@
         <nav>
           <ul>
             <li><a href="index.html">Home</a></li>
-            <li class="current"><a href="fortunegurupira12@gmail.com">Contact us</a></li>
-            <li><a href="fortunegurupira12@gmail.com">Services</a></li>
+            <li class="current"><a href="fortunegurup@gmail.com">Contact us</a></li>
+            <li><a href="fortunegurup@gmail.com">Services</a></li>
           </ul>
         </nav>
       </div>
